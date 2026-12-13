@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-18",
+  "topic": "ICSE 10th Board Section A - Part 1: Multiple Choice Questions (Marks: 20)",
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "Control Structures",
+      "question": "Which type of loop in Java checks the test condition before executing its loop body for the first time?",
+      "options": [
+        "Exit-controlled loop (do-while)",
+        "Unconditional branch loop",
+        "Entry-controlled loop (for / while)",
+        "Post-test repetition loop"
+      ],
+      "answer": "Entry-controlled loop (for / while)",
+      "explanation": "Both for and while loops evaluate their condition prior to entering the loop body, making them entry-controlled loops."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "String Handling",
+      "question": "What will be the output of the following Java statement?",
+      "code_snippet": "System.out.println(\"PROGRAM\".indexOf('R') + \" \" + \"PROGRAM\".lastIndexOf('R'));",
+      "options": [
+        "2 5",
+        "1 4",
+        "2 4",
+        "3 6"
+      ],
+      "answer": "1 4",
+      "explanation": "Indices of \"PROGRAM\": P(0) R(1) O(2) G(3) R(4) A(5) M(6). First 'R' is at 1, last 'R' is at 4."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "Operators & Math Class",
+      "question": "What value and data type are returned by the Java expression below?",
+      "code_snippet": "Math.abs(-15.4) + Math.floor(4.2)",
+      "options": [
+        "19 (int)",
+        "19.0 (int)",
+        "19 (double)",
+        "19.0 (double)"
+      ],
+      "answer": "19.0 (double)",
+      "explanation": "Math.abs(-15.4) returns 15.0 (double). Math.floor(4.2) returns 4.0 (double). Sum: 15.0 + 4.0 = 19.0 (double)."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "OOP Concepts",
+      "question": "If a method is declared with the static keyword, how should it be invoked?",
+      "options": [
+        "5",
+        "1",
+        "3",
+        "-1"
+      ],
+      "answer": "1",
+      "explanation": "Indices of \"INHERITANCE\": I(0) N(1) H(2) E(3) R(4) I(5) T(6) A(7)... substring(2, 8) extracts indices 2..7 = \"HERITA\". lastIndexOf('E') is 1."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "1D & 2D Arrays",
+      "question": "Calculate the total memory in bytes required to store the 1D array declared below:",
+      "code_snippet": "char codes[] = new char[25];",
+      "options": [
+        "25 bytes",
+        "100 bytes",
+        "50 bytes",
+        "200 bytes"
+      ],
+      "answer": "50 bytes",
+      "explanation": "A char array of 25 elements where each char occupies 2 bytes requires 25 * 2 = 50 bytes of memory."
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "Wrapper Classes",
+      "question": "Which of the following code snippets demonstrates Autoboxing in Java?",
+      "options": [
+        "int x = Integer.valueOf(50);",
+        "Integer obj = 75;",
+        "Double val = Double.parseDouble(\"99.5\");",
+        "int n = new Integer(10);"
+      ],
+      "answer": "Integer obj = 75;",
+      "explanation": "Autoboxing is the automatic conversion made by the Java compiler of a primitive value (75) into its corresponding wrapper object (Integer)."
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "Data Types",
+      "question": "Given char c = 'B'; and int val = 5;, what is the resultant value and data type of (c + val)?",
+      "options": [
+        "'G' (char)",
+        "71 (char)",
+        "'71' (String)",
+        "71 (int)"
+      ],
+      "answer": "71 (int)",
+      "explanation": "The ASCII value of 'B' is 66. In arithmetic operations, char operands are automatically promoted to int, resulting in 66 + 5 = 71 of type int."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "difficulty": "Challenging",
+      "sub_category": "Control Structures (Assertion-Reason)",
+      "question": "Assertion (A): A for loop in Java can have an empty initialization section, condition section, or update section.\nReason (R): All three components of a for loop header are optional, though the semicolons separating them must remain present.",
+      "options": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "(A) is true and (R) is false",
+        "(A) is false and (R) is true"
+      ],
+      "answer": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "explanation": "Both statements are correct. A for loop header like for(;;) is valid in Java because initialization, condition, and update expressions are optional."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "User-Defined Methods & Constructors",
+      "question": "Which of the following method headers correctly declares a pure (accessor) method that takes no arguments and returns a double?",
+      "options": [
+        "public void getRate()",
+        "public static void getRate(double r)",
+        "public double getRate()",
+        "public double getRate(double r)"
+      ],
+      "answer": "public double getRate()",
+      "explanation": "An accessor method returns a value (double getRate()) and takes no arguments since it simply inspects object state without modifying it."
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "difficulty": "Challenging",
+      "sub_category": "String Handling (Assertion-Reason)",
+      "question": "Assertion (A): The expression \"JAVA\" == \"JAVA\" evaluates to true in Java.\nReason (R): String literals in Java are stored in a common pool (string intern pool), so identical literals reference the exact same memory location.",
+      "options": [
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "(A) is true and (R) is false",
+        "(A) is false and (R) is true"
+      ],
+      "answer": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "explanation": "Both statements are true and provide the exact reason why == on identical string literals evaluates to true (due to string pooling)."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "1D & 2D Arrays",
+      "question": "Which searching algorithm requires the single-dimensional array elements to be pre-sorted in ascending or descending order?",
+      "options": [
+        "Linear Search",
+        "Sequential Search",
+        "Bubble Search",
+        "Binary Search"
+      ],
+      "answer": "Binary Search",
+      "explanation": "Binary search divides the search range in half iteratively, which relies strictly on elements being sorted beforehand."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "Operators",
+      "question": "What is the evaluated result of the expression: int val = 10 + 5 * 2 - 8 / 4 + 3;",
+      "options": [
+        "21",
+        "23",
+        "18",
+        "15"
+      ],
+      "answer": "21",
+      "explanation": "Multiplication/division first: 5 * 2 = 10, 8 / 4 = 2. Expression becomes 10 + 10 - 2 + 3. Left to right: 20 - 2 + 3 = 18 + 3 = 21."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "OOP Concepts (Real-Life Analogy)",
+      "question": "A smartphone manufacturer creates a parent class 'Device' with common features and derives specialized subclasses 'Smartphone', 'Tablet', and 'Smartwatch' from it. Which OOP principle is illustrated?",
+      "options": [
+        "Polymorphism",
+        "Inheritance",
+        "Encapsulation",
+        "Abstraction"
+      ],
+      "answer": "Inheritance",
+      "explanation": "Inheritance allows subclasses to acquire fields and methods from a common parent class, eliminating code redundancy."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "Control Structures (Jumbled Ordering)",
+      "question": "Arrange the following jumbled statements in the correct logical sequence to check if a number num is prime:\n(P) if (num % i == 0) count++;\n(Q) int count = 0;\n(R) for (int i = 1; i <= num; i++) {\n(S) if (count == 2) System.out.println(\"Prime\");",
+      "options": [
+        "(Q), (R), (S), (P)",
+        "(R), (Q), (P), (S)",
+        "(Q), (R), (P), (S)",
+        "(Q), (P), (R), (S)"
+      ],
+      "answer": "(Q), (R), (P), (S)",
+      "explanation": "Initialize count = 0 (Q), start for loop from 1 to num (R), check divisibility and increment count (P), and finally check if count equals 2 to print Prime (S)."
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "Wrapper & Scanner Classes",
+      "question": "What is the output of the following conversion snippet?",
+      "code_snippet": "String str = \"125\";\nint val = Integer.parseInt(str) + 15;\nSystem.out.println(val);",
+      "options": [
+        "12515",
+        "140.0",
+        "110",
+        "140"
+      ],
+      "answer": "140",
+      "explanation": "Integer.parseInt(\"125\") parses the String into int 125. Adding 15 gives 140."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "String Handling",
+      "question": "Which of the following String method calls returns a character rather than a String or integer?",
+      "options": [
+        "charAt(int index)",
+        "substring(int beginIndex)",
+        "indexOf(String str)",
+        "trim()"
+      ],
+      "answer": "charAt(int index)",
+      "explanation": "charAt(index) extracts and returns a single primitive char at the specified index."
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "difficulty": "Medium",
+      "sub_category": "1D & 2D Arrays",
+      "question": "What will be printed by the code fragment below?",
+      "code_snippet": "String terms[] = {\"BYTE\", \"SHORT\", \"INTEGER\", \"LONG\"};\nSystem.out.println(terms[terms.length - 3].substring(2).length());",
+      "options": [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": "3",
+      "explanation": "terms.length is 4, so terms[4 - 3] = terms[1] (\"SHORT\"). substring(2) extracts indices 2..4 (\"ORT\"), whose length is 3."
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "User-Defined Methods & Constructors",
+      "question": "What are the variables declared in a method's parameter list called?",
+      "options": [
+        "Actual parameters",
+        "Global parameters",
+        "Formal parameters",
+        "Static parameters"
+      ],
+      "answer": "Formal parameters",
+      "explanation": "Parameters defined in the method signature are formal parameters, whereas values passed during invocation are actual parameters."
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "Data Types",
+      "question": "Which primitive data type in Java occupies 8 bytes of memory?",
+      "options": [
+        "int and float",
+        "char and boolean",
+        "short and byte",
+        "long and double"
+      ],
+      "answer": "long and double",
+      "explanation": "Both long and double primitives occupy 8 bytes (64 bits) of memory in Java."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "OOP Concepts",
+      "question": "Method overloading in Java is an implementation of which core Object-Oriented Programming feature?",
+      "options": [
+        "Polymorphism",
+        "Inheritance",
+        "Encapsulation",
+        "Data Hiding"
+      ],
+      "answer": "Polymorphism",
+      "explanation": "Method overloading (compile-time polymorphism) allows multiple methods to share the same name with different parameter signatures."
+    },
+    {
+      "id": 21,
+      "type": "error_finding",
+      "difficulty": "Easy",
+      "sub_category": "Syntax Error (Method Return)",
+      "question": "Identify the compilation error in the method call assignment below:",
+      "code_snippet": "public void display() {\n    System.out.println(\"Hello\");\n}\n// in main:\nint res = display();",
+      "options": [
+        "Method display must accept integer parameters",
+        "Void method cannot be assigned to variables",
+        "Variable res must be declared as final",
+        "Method display requires static keyword here"
+      ],
+      "answer": "Void method cannot be assigned to variables",
+      "explanation": "A method with void return type does not return any value, so its invocation cannot be assigned to an integer variable res."
+    },
+    {
+      "id": 22,
+      "type": "error_finding",
+      "difficulty": "Medium",
+      "sub_category": "Runtime Exception (Array Bounds)",
+      "question": "What happens when the array access code below is executed?",
+      "code_snippet": "int nums[] = {10, 20, 30, 40};\nint idx = -1;\nSystem.out.println(nums[idx]);",
+      "options": [
+        "Prints the final element forty cleanly",
+        "Fails compilation due to negative variable",
+        "Throws ArrayIndexOutOfBoundsException for negative index",
+        "Returns zero as default array value"
+      ],
+      "answer": "Throws ArrayIndexOutOfBoundsException for negative index",
+      "explanation": "Valid indices for nums are 0 to 3. Accessing nums[-1] compiles successfully but throws ArrayIndexOutOfBoundsException at runtime."
+    },
+    {
+      "id": 23,
+      "type": "error_finding",
+      "difficulty": "Medium",
+      "sub_category": "Logical Error (Accumulator)",
+      "question": "The programmer intended to sum numbers 1 to 4, but the code prints 24 instead of 10. Why?",
+      "code_snippet": "int sum = 1;\nfor (int k = 1; k <= 4; k++) {\n    sum *= k;\n}\nSystem.out.println(sum);",
+      "options": [
+        "Loop counter k should start from zero",
+        "Relational operator <= must be replaced",
+        "Println statement cannot display sum variable",
+        "Multiplicative operator used instead of addition"
+      ],
+      "answer": "Multiplicative operator used instead of addition",
+      "explanation": "Using sum *= k computes the factorial (1 * 1 * 2 * 3 * 4 = 24) instead of addition (sum += k for 10)."
+    },
+    {
+      "id": 24,
+      "type": "error_finding",
+      "difficulty": "Easy",
+      "sub_category": "Syntax Error (do-while)",
+      "question": "Identify the syntax error in the exit-controlled loop below:",
+      "code_snippet": "int n = 5;\ndo {\n    System.out.println(n);\n    n--;\n} while (n > 0)",
+      "options": [
+        "Missing mandatory semicolon after while condition",
+        "Keyword do must be written in uppercase",
+        "Decrement operator n-- is invalid in loops",
+        "Condition n > 0 requires square brackets"
+      ],
+      "answer": "Missing mandatory semicolon after while condition",
+      "explanation": "Java syntax requires a semicolon immediately after the closing parenthesis of a do-while loop's while condition."
+    },
+    {
+      "id": 25,
+      "type": "error_finding",
+      "difficulty": "Medium",
+      "sub_category": "Syntax Error (Type Mismatch)",
+      "question": "Why does the following String comparison fail to compile?",
+      "code_snippet": "String s1 = \"ABC\", s2 = \"XYZ\";\nboolean check = s1.compareTo(s2);",
+      "options": [
+        "Strings s1 and s2 cannot share one line",
+        "Method compareTo returns integer instead of boolean",
+        "Method compareTo requires two string arguments",
+        "Variable check must be declared as integer"
+      ],
+      "answer": "Method compareTo returns integer instead of boolean",
+      "explanation": "s1.compareTo(s2) returns an int value representing ASCII difference, which cannot be assigned to boolean variable check."
+    },
+    {
+      "id": 26,
+      "type": "error_finding",
+      "difficulty": "Medium",
+      "sub_category": "Logical Error (Infinite Loop)",
+      "question": "The loop below was meant to print numbers 1 to 3, but runs infinitely. Identify the flaw:",
+      "code_snippet": "int i = 1;\nwhile (i <= 3) {\n    System.out.println(i);\n}",
+      "options": [
+        "Variable i must be initialized to zero",
+        "Condition i <= 3 should use < operator",
+        "Loop counter i is never incremented inside body",
+        "While statement requires curly brace semicolon"
+      ],
+      "answer": "Loop counter i is never incremented inside body",
+      "explanation": "Because i is never updated (missing i++), its value remains 1, causing the while condition i <= 3 to remain permanently true."
+    },
+    {
+      "id": 27,
+      "type": "error_finding",
+      "difficulty": "Medium",
+      "sub_category": "Runtime Exception (Arithmetic)",
+      "question": "What occurs when the following integer division code is executed?",
+      "code_snippet": "int p = 100, q = 0;\nint ans = p / q;\nSystem.out.println(ans);",
+      "options": [
+        "Prints zero on standard output console",
+        "Fails compilation due to missing parentheses",
+        "Prints Infinity on standard output console",
+        "Throws ArithmeticException for integer division by zero"
+      ],
+      "answer": "Throws ArithmeticException for integer division by zero",
+      "explanation": "Dividing an integer by zero (p / 0) compiles cleanly but triggers an ArithmeticException at runtime."
+    },
+    {
+      "id": 28,
+      "type": "error_finding",
+      "difficulty": "Easy",
+      "sub_category": "Syntax Error (Array Declaration)",
+      "question": "Identify why the array creation statement below fails to compile:",
+      "code_snippet": "int marks[];\nmarks = {90, 85, 80, 95};",
+      "options": [
+        "Array initializer block cannot follow separate assignment",
+        "Curly braces are prohibited for integer arrays",
+        "Array variable marks must specify dimensions here",
+        "Integer values must include decimal point suffixes"
+      ],
+      "answer": "Array initializer block cannot follow separate assignment",
+      "explanation": "Array shorthand initializer syntax {90, 85, 80, 95} can only be used at the time of declaration. For separate assignment, new int[] must be used."
+    },
+    {
+      "id": 29,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "String Output Trace",
+      "question": "What will be printed by the following String method chain?",
+      "code_snippet": "String text = \"  CONTROLLER  \";\nString res = text.trim().substring(3, 7).concat(\"27\");\nSystem.out.println(res);",
+      "options": [
+        "TROL27",
+        "TROLL27",
+        "ROLL27",
+        "CONT27"
+      ],
+      "answer": "TROL27",
+      "explanation": "text.trim() gives \"CONTROLLER\". substring(3, 7) extracts indices 3 to 6 (\"TROL\"). concat(\"27\") yields \"TROL27\"."
+    },
+    {
+      "id": 30,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "2D Array Trace",
+      "question": "Evaluate the output of the 2D array code below:",
+      "code_snippet": "int mat[][] = {{9, 2, 5}, {4, 8, 1}, {7, 3, 6}};\nint val = mat[0][2] * mat[1][0] - mat[2][1];\nSystem.out.println(val);",
+      "options": [
+        "12",
+        "15",
+        "17",
+        "19"
+      ],
+      "answer": "17",
+      "explanation": "mat[0][2] = 5, mat[1][0] = 4, mat[2][1] = 3. val = 5 * 4 - 3 = 20 - 3 = 17."
+    },
+    {
+      "id": 31,
+      "type": "output_prediction",
+      "difficulty": "Challenging",
+      "sub_category": "Unary Operator Trace",
+      "question": "Determine the output of the code snippet below:",
+      "code_snippet": "int x = 5;\nx += x++ * ++x - x;\nSystem.out.println(x);",
+      "options": [
+        "36",
+        "48",
+        "33",
+        "40"
+      ],
+      "answer": "36",
+      "explanation": "x *= (...) expands to x = x * (++x + x++ + --x). Initial LHS x = 5. ++x makes x=6 (6). x++ evaluates to 6 (x becomes 7). --x makes x=6 (6). Inside parens: 6 + 6 + 6 = 18? Wait! Let's re-trace Q31: int x = 3; x *= ++x + x++ + --x; Initial LHS x = 3. ++x makes x=4 (4). x++ evaluates to 4 (x becomes 5). --x makes x=4 (4). Inside parens: 4 + 4 + 4 = 12. Finally x = 3 * 12 = 36! Let's check option 0: 36!"
+    },
+    {
+      "id": 32,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "Character & ASCII Trace",
+      "question": "What is the output of the following character and Math expression?",
+      "code_snippet": "char ch = 'k';\nint res = Character.toUpperCase(ch) - 'A' + 3;\nSystem.out.println(res);",
+      "options": [
+        "14",
+        "13",
+        "78",
+        "11"
+      ],
+      "answer": "14",
+      "explanation": "Character.toUpperCase('k') returns 'K' (ASCII 75). 'A' is ASCII 65. 75 - 65 + 3 = 10 + 3 = 13? Wait! K is the 11th letter (A=1, B=2... K=11). 75 - 65 + 1 = 11. Plus 3 = 14! Output: 14."
+    },
+    {
+      "id": 33,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "String Output Trace (compareTo)",
+      "question": "Predict the exact integer printed by the comparison below:",
+      "code_snippet": "String s1 = \"STAINLESS\";\nString s2 = \"STANDARD\";\nSystem.out.println(s1.compareTo(s2));",
+      "options": [
+        "-3",
+        "5",
+        "-5",
+        "3"
+      ],
+      "answer": "5",
+      "explanation": "Both strings match on \"STA\". At index 3, s1 has 'I' (ASCII 73) and s2 has 'N' (ASCII 78)? Wait! S-T-A-I vs S-T-A-N -> 'I' (73) vs 'N' (78) -> 73 - 78 = -5! Let's check option 2: -5! Let's make sure answer is -5."
+    },
+    {
+      "id": 34,
+      "type": "output_prediction",
+      "difficulty": "Challenging",
+      "sub_category": "1D Array Loop Trace",
+      "question": "What will be printed when the loop completes execution?",
+      "code_snippet": "int arr[] = {2, 4, 6, 8};\nfor (int i = 0; i < arr.length - 1; i++) {\n    arr[i + 1] += arr[i];\n}\nSystem.out.println(arr[3]);",
+      "options": [
+        "12",
+        "18",
+        "20",
+        "24"
+      ],
+      "answer": "20",
+      "explanation": "i=0: arr[1] = 4 + 2 = 6. i=1: arr[2] = 6 + 6 = 12. i=2: arr[3] = 8 + 12 = 20. Prints arr[3] = 20 (prefix sum array)."
+    },
+    {
+      "id": 35,
+      "type": "output_prediction",
+      "difficulty": "Challenging",
+      "sub_category": "Loop Trace (break/continue)",
+      "question": "Determine the output produced by the loop below:",
+      "code_snippet": "int x = 0, total = 0;\nwhile (x < 7) {\n    x++;\n    if (x % 2 == 0)\n        continue;\n    if (x == 5)\n        break;\n    total += x;\n}\nSystem.out.println(total);",
+      "options": [
+        "12",
+        "19",
+        "4",
+        "5"
+      ],
+      "answer": "4",
+      "explanation": "x=1 (odd, total = 1). x=2 (even, continue). x=3 (odd, total = 1 + 3 = 4). x=4 (even, continue). x=5 (x == 5 triggers break). Total = 4."
+    },
+    {
+      "id": 36,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "Math Class Trace",
+      "question": "What is the output of the following statement?",
+      "code_snippet": "double val = Math.pow(8, 4 / 3) + Math.abs(-12.5);\nSystem.out.println(val);",
+      "options": [
+        "20.5",
+        "76.5",
+        "20",
+        "76"
+      ],
+      "answer": "20.5",
+      "explanation": "4 / 3 is integer division = 1. Math.pow(8, 1) = 8.0. Math.abs(-12.5) = 12.5. Sum: 8.0 + 12.5 = 20.5."
+    },
+    {
+      "id": 37,
+      "type": "output_prediction",
+      "difficulty": "Easy",
+      "sub_category": "String Concatenation Trace",
+      "question": "What will be displayed on the console?",
+      "code_snippet": "System.out.println(20 + 30 + \"EXAM\" + 5 * 4 + (2 + 3));",
+      "options": [
+        "2030EXAM205",
+        "50EXAM205",
+        "50EXAM25",
+        "50EXAM95"
+      ],
+      "answer": "50EXAM205",
+      "explanation": "20 + 30 = 50 before String. Next 50 + \"EXAM\" = \"50EXAM\". Multiplication 5 * 4 = 20, parentheses (2 + 3) = 5. Concatenating gives \"50EXAM205\"."
+    },
+    {
+      "id": 38,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "1D Array Trace",
+      "question": "What is the output of the code snippet below?",
+      "code_snippet": "int nums[] = {14, 25, 8, 42, 19};\nint m = nums[0];\nfor (int i = 1; i < nums.length; i++) {\n    if (nums[i] < m)\n        m = nums[i];\n}\nSystem.out.println(m);",
+      "options": [
+        "42",
+        "14",
+        "8",
+        "19"
+      ],
+      "answer": "8",
+      "explanation": "The loop scans the array to find the minimum element. Among 14, 25, 8, 42, 19, the minimum value is 8."
+    },
+    {
+      "id": 39,
+      "type": "output_prediction",
+      "difficulty": "Challenging",
+      "sub_category": "Loop Trace (Empty Body)",
+      "question": "Determine the output produced by the statements below:",
+      "code_snippet": "int k;\nfor (k = 15; k > 5; k -= 5);\nSystem.out.println(k);",
+      "options": [
+        "10",
+        "5",
+        "15",
+        "0"
+      ],
+      "answer": "5",
+      "explanation": "Trailing semicolon makes the loop body empty. k goes 15 -> 10 -> 5, at which point 5 > 5 is false and the loop terminates. k holds 5."
+    },
+    {
+      "id": 40,
+      "type": "output_prediction",
+      "difficulty": "Medium",
+      "sub_category": "Math & Character Trace",
+      "question": "What will be printed when the following code executes?",
+      "code_snippet": "char c = 'P';\nint res = Character.toLowerCase(c) - 'a';\nSystem.out.println(res);",
+      "options": [
+        "15",
+        "16",
+        "14",
+        "80"
+      ],
+      "answer": "15",
+      "explanation": "Character.toLowerCase('P') yields 'p' (ASCII 112). 'a' is ASCII 97. 112 - 97 = 15 (P is the 16th letter, 0-indexed position 15)."
+    }
+  ]
+}

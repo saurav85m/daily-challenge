@@ -1,161 +1,81 @@
 {
-  "date": "2026-07-25",
-  "topic": "Library Classes Arrays and String Handlingg",
+  "date": "2026-07-22",
+  "topic": "Library Classes Arrays and String Handling",
   "questions": [
     {
       "id": 1,
       "type": "mcq",
-      "question": "What will the function Math.pow(2, 3) return in Java?",
-      "options": ["5.0", "6.0", "8.0", "9.0"],
-      "answer": "8.0",
-      "explanation": "Math.pow(base, exponent) returns the base raised to the power of the exponent as a double. 2 to the power of 3 is 8.0."
+      "difficulty": "Easy",
+      "sub_category": "Control Structures (Loops & Conditionals)",
+      "question": "Which of the following is an example of an entry-controlled loop?",
+      "options": [
+        "do-while",
+        "while",
+        "goto",
+        "switch"
+      ],
+      "answer": "while",
+      "explanation": "A 'while' loop tests its condition before executing the loop body, making it an entry-controlled loop."
     },
     {
       "id": 2,
       "type": "mcq",
-      "question": "What is the default value stored in an integer array cell before any value is assigned?",
-      "options": ["null", "0", "1", "Garbage value"],
-      "answer": "0",
-      "explanation": "In Java, when an integer array is initialized using the 'new' keyword, all cells are automatically filled with the default value of 0."
+      "difficulty": "Easy",
+      "sub_category": "Library Methods (Math/Character)",
+      "question": "What is the return type of the method Character.toUpperCase(char ch)?",
+      "options": [
+        "int",
+        "char",
+        "String",
+        "boolean"
+      ],
+      "answer": "char",
+      "explanation": "Character.toUpperCase() converts the input character and returns its uppercase char value."
     },
     {
       "id": 3,
       "type": "mcq",
-      "question": "Which of the following methods correctly compares the contents of two strings for equality?",
-      "options": ["==", "equals()", "compare()", "isEqual()"],
-      "answer": "equals()",
-      "explanation": "The equals() method compares the actual characters inside the strings, whereas '==' compares their memory locations."
+      "difficulty": "Easy",
+      "sub_category": "Data Types & Variables",
+      "question": "Which keyword is used to allocate memory dynamically for objects and arrays?",
+      "options": [
+        "malloc",
+        "create",
+        "new",
+        "allocate"
+      ],
+      "answer": "new",
+      "explanation": "The 'new' operator dynamically allocates memory at runtime for objects and arrays in Java[cite: 2]."
     },
     {
       "id": 4,
       "type": "mcq",
-      "question": "What does the indexOf() method return if the searched character is NOT found in the string?",
-      "options": ["0", "null", "Error", "-1"],
-      "answer": "-1",
-      "explanation": "If the character or substring is not present, indexOf() always returns -1."
+      "difficulty": "Medium",
+      "sub_category": "Library Methods (Math/Character)",
+      "question": "What does Math.cbrt(27.0) evaluate to?",
+      "options": [
+        "3.0",
+        "3",
+        "9.0",
+        "9"
+      ],
+      "answer": "3.0",
+      "explanation": "Math.cbrt() calculates the cube root of a number and returns a double value, so the cube root of 27.0 is 3.0."
     },
     {
       "id": 5,
       "type": "mcq",
-      "question": "Which wrapper class method is used to convert a String into a double data type?",
-      "options": ["Double.valueOf()", "Double.parseDouble()", "Both A and B", "None of the above"],
-      "answer": "Both A and B",
-      "explanation": "Both Double.parseDouble() and Double.valueOf() can be used to convert a numeric String into a double."
-    },
-    {
-      "id": 6,
-      "type": "error_finding",
-      "question": "Identify the error in the following code snippet.",
-      "code_snippet": "int marks[] = {85, 90, 95};\nint total = marks.length();",
+      "difficulty": "Medium",
+      "sub_category": "OOP Principles & Modifiers",
+      "question": "Which access specifier makes a member visible only within its own class?",
       "options": [
-        "Array brackets should be empty",
-        "length should not have parentheses",
-        "int should be Integer",
-        "No error"
+        "public",
+        "protected",
+        "private",
+        "default"
       ],
-      "answer": "length should not have parentheses",
-      "explanation": "For arrays, length is a property, not a method. It must be written as marks.length."
-    },
-    {
-      "id": 7,
-      "type": "error_finding",
-      "question": "Identify the error in the following code snippet.",
-      "code_snippet": "String word = \"Computer\";\nchar letter = word.charAt('3');",
-      "options": [
-        "charAt expects an integer, not a character",
-        "Index '3' is out of bounds",
-        "word should use single quotes",
-        "No error"
-      ],
-      "answer": "charAt expects an integer, not a character",
-      "explanation": "The charAt() method takes an integer index. It should be word.charAt(3) without the single quotes around the number."
-    },
-    {
-      "id": 8,
-      "type": "error_finding",
-      "question": "Identify the error in the following code snippet.",
-      "code_snippet": "int num = Math.sqrt(25);",
-      "options": [
-        "Math.sqrt is not a valid method",
-        "Math.sqrt returns a double, not an int",
-        "25 should be in quotes",
-        "No error"
-      ],
-      "answer": "Math.sqrt returns a double, not an int",
-      "explanation": "Math.sqrt() always returns a double value. It must either be stored in a double variable or explicitly cast to an int."
-    },
-    {
-      "id": 9,
-      "type": "error_finding",
-      "question": "Identify the error in the following code snippet.",
-      "code_snippet": "String name1 = \"Gagu\";\nString name2 = \"gagu\";\nboolean match = name1.EqualsIgnoreCase(name2);",
-      "options": [
-        "Method should be equalsIgnoreCase()",
-        "Strings cannot be compared",
-        "match should be an int",
-        "No error"
-      ],
-      "answer": "Method should be equalsIgnoreCase()",
-      "explanation": "Java methods are strictly camelCase. The correct method name starts with a lowercase 'e': equalsIgnoreCase()."
-    },
-    {
-      "id": 10,
-      "type": "error_finding",
-      "question": "Identify the error in the following code snippet.",
-      "code_snippet": "int arr[] = new int[5];\narr[5] = 100;",
-      "options": [
-        "new keyword is not required",
-        "Index 5 is out of bounds",
-        "100 is too large for an int",
-        "No error"
-      ],
-      "answer": "Index 5 is out of bounds",
-      "explanation": "An array of size 5 has valid indices from 0 to 4. Attempting to store data at arr[5] causes an ArrayIndexOutOfBoundsException."
-    },
-    {
-      "id": 11,
-      "type": "output_prediction",
-      "question": "What will be the output of the following code snippet?",
-      "code_snippet": "System.out.println(Math.ceil(4.1));",
-      "options": ["4.0", "4", "5.0", "5"],
-      "answer": "5.0",
-      "explanation": "Math.ceil() rounds the number up to the nearest integer and returns it as a double."
-    },
-    {
-      "id": 12,
-      "type": "output_prediction",
-      "question": "What will be the output of the following code snippet?",
-      "code_snippet": "String s = \"Java\";\nSystem.out.println(s + 10 + 20);",
-      "options": ["Java1020", "Java30", "Error", "30Java"],
-      "answer": "Java1020",
-      "explanation": "Because the expression starts with a String, the '+' operator acts as text concatenation all the way through, not mathematical addition."
-    },
-    {
-      "id": 13,
-      "type": "output_prediction",
-      "question": "What will be the output of the following code snippet?",
-      "code_snippet": "System.out.println(\"Application\".startsWith(\"app\"));",
-      "options": ["true", "false", "Error", "1"],
-      "answer": "false",
-      "explanation": "String methods are case-sensitive. \"Application\" starts with a capital 'A', so checking for lowercase \"app\" returns false."
-    },
-    {
-      "id": 14,
-      "type": "output_prediction",
-      "question": "What will be the output of the following code snippet?",
-      "code_snippet": "int arr[][] = {{5, 10}, {15, 20}, {25, 30}};\nSystem.out.println(arr.length);",
-      "options": ["2", "3", "6", "Error"],
-      "answer": "3",
-      "explanation": "Applying .length to a 2D array returns the number of rows. There are 3 rows in this array."
-    },
-    {
-      "id": 15,
-      "type": "output_prediction",
-      "question": "What will be the output of the following code snippet?",
-      "code_snippet": "char c = 'A';\nc += 2;\nSystem.out.println(c);",
-      "options": ["A2", "C", "67", "Error"],
-      "answer": "C",
-      "explanation": "The ASCII value of 'A' is 65. Adding 2 makes it 67, which corresponds to the character 'C'."
+      "answer": "private",
+      "explanation": "Members declared as 'private' are accessible strictly within the declaring class and hidden from all other classes."
     }
   ]
 }

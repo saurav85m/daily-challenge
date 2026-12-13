@@ -1,151 +1,81 @@
 {
-  "date": "2026-07-30",
+  "date": "2026-07-22",
   "topic": "Library Classes Arrays and String Handling",
   "questions": [
     {
       "id": 1,
       "type": "mcq",
-      "question": "Which Math function rounds a floating-point value to the nearest integer?",
-      "options": ["Math.ceil()", "Math.floor()", "Math.round()", "Math.abs()"],
-      "answer": "Math.round()",
-      "explanation": "Math.round() rounds a float to the nearest int, or a double to the nearest long."
+      "difficulty": "Easy",
+      "sub_category": "Control Structures (Loops & Conditionals)",
+      "question": "Which of the following is an example of an entry-controlled loop?",
+      "options": [
+        "do-while",
+        "while",
+        "goto",
+        "switch"
+      ],
+      "answer": "while",
+      "explanation": "A 'while' loop tests its condition before executing the loop body, making it an entry-controlled loop."
     },
     {
       "id": 2,
       "type": "mcq",
-      "question": "Which method compares two Strings lexicographically, ignoring case differences?",
-      "options": ["equals()", "equalsIgnoreCase()", "compareTo()", "compareToIgnoreCase()"],
-      "answer": "compareToIgnoreCase()",
-      "explanation": "compareToIgnoreCase() compares two strings lexicographically, ignoring lower/upper case."
+      "difficulty": "Easy",
+      "sub_category": "Library Methods (Math/Character)",
+      "question": "What is the return type of the method Character.toUpperCase(char ch)?",
+      "options": [
+        "int",
+        "char",
+        "String",
+        "boolean"
+      ],
+      "answer": "char",
+      "explanation": "Character.toUpperCase() converts the input character and returns its uppercase char value."
     },
     {
       "id": 3,
       "type": "mcq",
-      "question": "In a 2D array defined as int m[][] = new int[4][5]; what does 5 represent?",
-      "options": ["Number of rows", "Number of columns", "Starting index", "Total capacity"],
-      "answer": "Number of columns",
-      "explanation": "In Java 2D arrays, the second bracket determines the number of columns."
+      "difficulty": "Easy",
+      "sub_category": "Data Types & Variables",
+      "question": "Which keyword is used to allocate memory dynamically for objects and arrays?",
+      "options": [
+        "malloc",
+        "create",
+        "new",
+        "allocate"
+      ],
+      "answer": "new",
+      "explanation": "The 'new' operator dynamically allocates memory at runtime for objects and arrays in Java[cite: 2]."
     },
     {
       "id": 4,
       "type": "mcq",
-      "question": "What happens if you try to access an array index that is larger than its length?",
-      "options": ["Returns null", "Returns 0", "ArrayIndexOutOfBoundsException", "Array expands automatically"],
-      "answer": "ArrayIndexOutOfBoundsException",
-      "explanation": "Accessing an invalid index throws an ArrayIndexOutOfBoundsException at runtime."
+      "difficulty": "Medium",
+      "sub_category": "Library Methods (Math/Character)",
+      "question": "What does Math.cbrt(27.0) evaluate to?",
+      "options": [
+        "3.0",
+        "3",
+        "9.0",
+        "9"
+      ],
+      "answer": "3.0",
+      "explanation": "Math.cbrt() calculates the cube root of a number and returns a double value, so the cube root of 27.0 is 3.0."
     },
     {
       "id": 5,
       "type": "mcq",
-      "question": "What is the return type of the trim() method in Java?",
-      "options": ["void", "String", "char", "boolean"],
-      "answer": "String",
-      "explanation": "The trim() method returns a new String with leading and trailing whitespace removed."
-    },
-    {
-      "id": 6,
-      "type": "error_finding",
-      "question": "Identify the error: int a[] = {1, 2, 3}; int size = a.length();",
+      "difficulty": "Medium",
+      "sub_category": "OOP Principles & Modifiers",
+      "question": "Which access specifier makes a member visible only within its own class?",
       "options": [
-        "Array brackets should be empty",
-        "length should not have parentheses",
-        "int should be Integer",
-        "No error"
+        "public",
+        "protected",
+        "private",
+        "default"
       ],
-      "answer": "length should not have parentheses",
-      "explanation": "For arrays, length is a property, not a method. It must be written as a.length."
-    },
-    {
-      "id": 7,
-      "type": "error_finding",
-      "question": "Identify the error: boolean b = \"Apple\".compareTo(\"apple\");",
-      "options": [
-        "compareTo returns an int, not a boolean",
-        "Strings cannot be compared",
-        "Method should be compare",
-        "No error"
-      ],
-      "answer": "compareTo returns an int, not a boolean",
-      "explanation": "The compareTo() method returns an integer representing the ASCII difference."
-    },
-    {
-      "id": 8,
-      "type": "error_finding",
-      "question": "Identify the error: char c = \"A\";",
-      "options": [
-        "c must be a String",
-        "Character literals must use single quotes",
-        "char should be Character",
-        "No error"
-      ],
-      "answer": "Character literals must use single quotes",
-      "explanation": "Single characters in Java must be enclosed in single quotes ('A')."
-    },
-    {
-      "id": 9,
-      "type": "error_finding",
-      "question": "Identify the error: String s = \"BlueJ\"; s.concat('V');",
-      "options": [
-        "concat() requires a String argument",
-        "Strings cannot be concatenated",
-        "concat is not a valid method",
-        "No error"
-      ],
-      "answer": "concat() requires a String argument",
-      "explanation": "The concat() method requires a String (in double quotes), not a char."
-    },
-    {
-      "id": 10,
-      "type": "error_finding",
-      "question": "Identify the error: int m[5] = {2, 4, 6, 8, 10};",
-      "options": [
-        "Array type is incorrect",
-        "Java does not allow size inside brackets during array initialization",
-        "Array requires new keyword here",
-        "No error"
-      ],
-      "answer": "Java does not allow size inside brackets during array initialization",
-      "explanation": "When directly initializing an array with values, you leave the brackets empty: int m[] = {2, 4, 6, 8, 10};"
-    },
-    {
-      "id": 11,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(Math.round(4.5));",
-      "options": ["4", "5", "4.0", "5.0"],
-      "answer": "5",
-      "explanation": "Math.round() rounds up to the nearest integer. 4.5 rounds up to 5."
-    },
-    {
-      "id": 12,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(\"Hello\".replace('l', 'L'));",
-      "options": ["HeLlo", "HeLLo", "Hello", "Error"],
-      "answer": "HeLLo",
-      "explanation": "The replace() method replaces all occurrences of the specified character."
-    },
-    {
-      "id": 13,
-      "type": "output_prediction",
-      "question": "What will be the output of: int a[] = {5, 10}; System.out.println(a[0] + a[1]);",
-      "options": ["5", "10", "15", "510"],
-      "answer": "15",
-      "explanation": "a[0] is 5 and a[1] is 10. Their sum is 15."
-    },
-    {
-      "id": 14,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(\"School\".substring(3));",
-      "options": ["Sch", "ool", "hoo", "Error"],
-      "answer": "ool",
-      "explanation": "Using substring with a single argument extracts from that index to the end of the string. Index 3 is 'o'."
-    },
-    {
-      "id": 15,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(\"Apple\".equals(\"apple\"));",
-      "options": ["true", "false", "Error", "0"],
-      "answer": "false",
-      "explanation": "The equals() method is strictly case-sensitive."
+      "answer": "private",
+      "explanation": "Members declared as 'private' are accessible strictly within the declaring class and hidden from all other classes."
     }
   ]
 }

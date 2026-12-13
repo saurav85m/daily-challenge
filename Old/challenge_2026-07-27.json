@@ -1,151 +1,81 @@
 {
-  "date": "2026-07-27",
+  "date": "2026-07-22",
   "topic": "Library Classes Arrays and String Handling",
   "questions": [
     {
       "id": 1,
       "type": "mcq",
-      "question": "Which Math method returns the largest of two numbers?",
-      "options": ["Math.largest()", "Math.maximum()", "Math.max()", "Math.high()"],
-      "answer": "Math.max()",
-      "explanation": "Math.max(a, b) compares two arguments and returns the greater value."
+      "difficulty": "Easy",
+      "sub_category": "Control Structures (Loops & Conditionals)",
+      "question": "Which of the following is an example of an entry-controlled loop?",
+      "options": [
+        "do-while",
+        "while",
+        "goto",
+        "switch"
+      ],
+      "answer": "while",
+      "explanation": "A 'while' loop tests its condition before executing the loop body, making it an entry-controlled loop."
     },
     {
       "id": 2,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(\"Programming\".endsWith(\"ing\"));",
-      "options": ["true", "false", "Error", "1"],
-      "answer": "true",
-      "explanation": "The string \"Programming\" indeed ends with the suffix \"ing\", so it returns true."
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "Library Methods (Math/Character)",
+      "question": "What is the return type of the method Character.toUpperCase(char ch)?",
+      "options": [
+        "int",
+        "char",
+        "String",
+        "boolean"
+      ],
+      "answer": "char",
+      "explanation": "Character.toUpperCase() converts the input character and returns its uppercase char value."
     },
     {
       "id": 3,
-      "type": "error_finding",
-      "question": "Identify the error: char arr[] = {'A', 'B' 'C'};",
+      "type": "mcq",
+      "difficulty": "Easy",
+      "sub_category": "Data Types & Variables",
+      "question": "Which keyword is used to allocate memory dynamically for objects and arrays?",
       "options": [
-        "Missing comma between 'B' and 'C'",
-        "Array cannot hold chars",
-        "Characters need double quotes",
-        "No error"
+        "malloc",
+        "create",
+        "new",
+        "allocate"
       ],
-      "answer": "Missing comma between 'B' and 'C'",
-      "explanation": "Elements in an array initializer list must be separated by commas."
+      "answer": "new",
+      "explanation": "The 'new' operator dynamically allocates memory at runtime for objects and arrays in Java[cite: 2]."
     },
     {
       "id": 4,
       "type": "mcq",
-      "question": "Which of these statements about Java Strings is true?",
-      "options": ["Strings are mutable", "Strings are immutable", "Strings are primitive types", "Strings cannot be concatenated"],
-      "answer": "Strings are immutable",
-      "explanation": "In Java, String objects are immutable, meaning their state cannot be changed after they are created."
+      "difficulty": "Medium",
+      "sub_category": "Library Methods (Math/Character)",
+      "question": "What does Math.cbrt(27.0) evaluate to?",
+      "options": [
+        "3.0",
+        "3",
+        "9.0",
+        "9"
+      ],
+      "answer": "3.0",
+      "explanation": "Math.cbrt() calculates the cube root of a number and returns a double value, so the cube root of 27.0 is 3.0."
     },
     {
       "id": 5,
       "type": "mcq",
-      "question": "What is the return type of Math.random()?",
-      "options": ["int", "double", "float", "boolean"],
-      "answer": "double",
-      "explanation": "Math.random() generates a pseudorandom double value greater than or equal to 0.0 and less than 1.0."
-    },
-    {
-      "id": 6,
-      "type": "mcq",
-      "question": "Which method inserts a string into an existing StringBuffer?",
-      "options": ["add()", "append()", "insert()", "put()"],
-      "answer": "insert()",
-      "explanation": "The insert(int offset, String str) method pushes a string into the buffer at the specified index."
-    },
-    {
-      "id": 7,
-      "type": "mcq",
-      "question": "How do you find the number of characters in a String variable named 'text'?",
-      "options": ["text.size()", "text.length", "text.length()", "text.count()"],
-      "answer": "text.length()",
-      "explanation": "For String objects, length() is a method and requires parentheses."
-    },
-    {
-      "id": 8,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(10 + 20 + \"Java\");",
-      "options": ["1020Java", "30Java", "Java30", "Error"],
-      "answer": "30Java",
-      "explanation": "Operations are evaluated left to right. 10 + 20 are integers so they are added to make 30, then concatenated with \"Java\"."
-    },
-    {
-      "id": 9,
-      "type": "output_prediction",
-      "question": "What will be the output of: int m[][] = {{1,2,3}, {4,5,6}, {7,8,9}}; System.out.println(m[2][0]);",
-      "options": ["7", "3", "8", "4"],
-      "answer": "7",
-      "explanation": "m[2] accesses the third row {7,8,9}. m[2][0] accesses the first element of that row, which is 7."
-    },
-    {
-      "id": 10,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(Math.round(8.5));",
-      "options": ["8", "9", "8.0", "9.0"],
-      "answer": "9",
-      "explanation": "Math.round() rounds a float to the nearest int, or a double to the nearest long. 8.5 rounds up to 9."
-    },
-    {
-      "id": 11,
-      "type": "output_prediction",
-      "question": "What will be the output of: System.out.println(Character.isLowerCase('M'));",
-      "options": ["true", "false", "Error", "M"],
-      "answer": "false",
-      "explanation": "'M' is an uppercase letter, so the method returns false."
-    },
-    {
-      "id": 12,
-      "type": "error_finding",
-      "question": "Identify the error: float f = Float.valueOf(\"4.5\");",
+      "difficulty": "Medium",
+      "sub_category": "OOP Principles & Modifiers",
+      "question": "Which access specifier makes a member visible only within its own class?",
       "options": [
-        "valueOf() requires a char",
-        "String cannot be converted to float",
-        "No error",
-        "float must be Float"
+        "public",
+        "protected",
+        "private",
+        "default"
       ],
-      "answer": "No error",
-      "explanation": "Float.valueOf() returns a Float object, which is automatically unboxed to the primitive float data type."
-    },
-    {
-      "id": 13,
-      "type": "error_finding",
-      "question": "Identify the error: StringBuffer sb = new StringBuffer(\"Hello\"); sb.setLength(2.5);",
-      "options": [
-        "setLength() takes an integer argument",
-        "StringBuffer doesn't support setLength()",
-        "2.5 must be in quotes",
-        "No error"
-      ],
-      "answer": "setLength() takes an integer argument",
-      "explanation": "The length of a buffer must be an exact whole number (int), not a decimal."
-    },
-    {
-      "id": 14,
-      "type": "error_finding",
-      "question": "Identify the error: String a = \"School\"; int pos = a.indexOf(\"o\", \"c\");",
-      "options": [
-        "indexOf doesn't take two Strings",
-        "The second argument must be an integer",
-        "Both arguments must be integers",
-        "No error"
-      ],
-      "answer": "The second argument must be an integer",
-      "explanation": "When using two arguments for indexOf, the second argument represents the starting index position and must be an int."
-    },
-    {
-      "id": 15,
-      "type": "error_finding",
-      "question": "Identify the error: int val = integer.parseInt(\"50\");",
-      "options": [
-        "integer should be Integer",
-        "parseInt is invalid",
-        "val must be a String",
-        "No error"
-      ],
-      "answer": "integer should be Integer",
-      "explanation": "Wrapper classes in Java must start with a capital letter (Integer)."
+      "answer": "private",
+      "explanation": "Members declared as 'private' are accessible strictly within the declaring class and hidden from all other classes."
     }
   ]
 }
