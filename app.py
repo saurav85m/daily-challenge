@@ -14,7 +14,7 @@ from utils.github_db import (
 
 # 1. Page Configuration for Mobile-First experience
 st.set_page_config(
-    page_title="Gagu's Daily Challenge",
+    page_title="Neha's Daily Challenge",
     page_icon="🎯",
     layout="centered",
     initial_sidebar_state="collapsed",
@@ -34,7 +34,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("🎯 Gagu's Daily Challenge")
+st.title("🎯 Neha's Daily Challenge")
 
 #SAURVA temporary Commented Out to Resolve Issue
 # st.page_link(
@@ -49,7 +49,7 @@ st.write("Sharpen your coding skills 15 minutes a day!")
 col1, col2 = st.columns([1, 1])
 with col1:
     student_name = st.selectbox(
-        "Student", ["Gagu", "Guest"], index=0
+        "Student", ["Neha", "Guest"], index=0
     )
 with col2:
     challenge_date = st.date_input(
